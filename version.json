@@ -1,40 +1,40 @@
 {
-  "version": "1.8.5",
+  "version": "1.8.6",
   "files": [
     {
       "path": "Accessibility.dll",
-      "sha256": "d8e31d4bf36476e75470730d469be5a471d293bbdece8708cdb1344ecba6d498",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/Accessibility.dll"
+      "sha256": "88ed9af391301b919b254c321a7081c50e78485e57f1725878459322d3c3afdb",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/Accessibility.dll"
     },
     {
       "path": "clretwrc.dll",
-      "sha256": "4b848b0ed6ad94a455a85e93cd0c10faef62f349c7ce6f39415ae55af72655d0",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/clretwrc.dll"
+      "sha256": "f25a11d20b069b3bab1279cfef14d46c058bc2dfe8d2fe8fe8d74fefe52448a0",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/clretwrc.dll"
     },
     {
       "path": "clrgc.dll",
-      "sha256": "ebfb09f29cfdc3cd269a4a5bccc0bc6e4e7afce9a7d263e43cb52bdec98e9e43",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/clrgc.dll"
+      "sha256": "20a907670cdf3162d9b300914991d10ba28fc3c6b704377b58322c2886d9b8b3",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/clrgc.dll"
     },
     {
       "path": "clrgcexp.dll",
-      "sha256": "936c6122bb95df8bb6c7552e93ac01e426bfa5a5081dd7fc774703e05edb2d04",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/clrgcexp.dll"
+      "sha256": "b574745f1cebab1a7479b184a0299a5e284508f4095c7c0af72651de80461c53",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/clrgcexp.dll"
     },
     {
       "path": "clrjit.dll",
-      "sha256": "e33038c23f32074683e170b0ea74dae6ee74a05bb5e8ef6c9fd4cc43771b34cf",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/clrjit.dll"
+      "sha256": "22231ec740134103c575c7869b060b4ba2250b4ab9b5f964b93e94298b53a1e1",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/clrjit.dll"
     },
     {
       "path": "coreclr.dll",
-      "sha256": "1bc65b8d45474b19adf3ca85ce881087aff599ffc72b2c1a323e878227757b65",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/coreclr.dll"
+      "sha256": "a6988fc77326c245873986446de4f15218df929664750d333cb2d42486c071da",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/coreclr.dll"
     },
     {
       "path": "createdump.exe",
-      "sha256": "da50d230f70332385b86c44f9dc3f571b60340f8b603bc0e2f201b5a19240acd",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/createdump.exe"
+      "sha256": "5161f24ccbe3af9ff224cab8d667f87920a58136dd045b054999e19ac29004f3",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/createdump.exe"
     },
     {
       "path": "D3DCompiler_47_cor3.dll",
@@ -43,8 +43,8 @@
     },
     {
       "path": "DirectWriteForwarder.dll",
-      "sha256": "84a254d16d68bdea52981338cb9ed5a2cc52369b51c8c91e72c4714ee2ad199e",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/DirectWriteForwarder.dll"
+      "sha256": "43d9d2ac0ba4f67b5e0a1bf08f5e247ed44badf5227b1b3dd85b2bf962c7ca24",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/DirectWriteForwarder.dll"
     },
     {
       "path": "Google.Apis.Auth.dll",
@@ -78,13 +78,13 @@
     },
     {
       "path": "hostfxr.dll",
-      "sha256": "5b9358572daa76176f97f1bb80fe764b24ee1bc2cce0579230e7f9a28e3fbbed",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/hostfxr.dll"
+      "sha256": "2c14e9b4a540d98971b60cbaffcdde4f22328bd24bf75b68aa9e6bee13c2ca25",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/hostfxr.dll"
     },
     {
       "path": "hostpolicy.dll",
-      "sha256": "84275dc570382246b4b36ebb3094c2b38190c2fd80998d1da20b95dfcae1c546",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/hostpolicy.dll"
+      "sha256": "20405152b719ccb8d4e0361f3259db8875d8d4f3c97d1fbea4e1ca6cc6d21902",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/hostpolicy.dll"
     },
     {
       "path": "libmp3lame.32.dll",
@@ -98,13 +98,13 @@
     },
     {
       "path": "Microsoft.CSharp.dll",
-      "sha256": "d8ea1fbbaafdc9734420131c5d1f4624826e411bad3e51d3eb4fb95ab154f66f",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/Microsoft.CSharp.dll"
+      "sha256": "b48d497a3ec9ef5cf7fd1eeaf01e6f77673d8852c9c04a25b3b513b09e1f1c0b",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/Microsoft.CSharp.dll"
     },
     {
       "path": "Microsoft.DiaSymReader.Native.amd64.dll",
-      "sha256": "70e4b89978ce57ef87b28f4921f3140c383b04aa96e7f3bdb3c4ebb898fd8a72",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.6.8/Microsoft.DiaSymReader.Native.amd64.dll"
+      "sha256": "ad3e85687b8d2d2eb09d1f097fdf7095372dbb044db5b64179f2d4b8024fed2b",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/Microsoft.DiaSymReader.Native.amd64.dll"
     },
     {
       "path": "Microsoft.Extensions.DependencyInjection.Abstractions.dll",
@@ -118,68 +118,68 @@
     },
     {
       "path": "Microsoft.VisualBasic.Core.dll",
-      "sha256": "578203d4915aa43283a3d6fa1083f4b80f333ef544e39ff0fcfdada1b7499a7d",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/Microsoft.VisualBasic.Core.dll"
+      "sha256": "c22b26a9b48eea35ea5411e97208d82b0d5b247701e2be676bf61a1db0952672",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/Microsoft.VisualBasic.Core.dll"
     },
     {
       "path": "Microsoft.VisualBasic.dll",
-      "sha256": "706f3649934698e9e74edc62c8a704cac2914b58285c886a9333851e551ae121",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/Microsoft.VisualBasic.dll"
+      "sha256": "563423f7703eb2cebfe739eebe82a664f2e251cf4958db498e8f9f927858fd95",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/Microsoft.VisualBasic.dll"
     },
     {
       "path": "Microsoft.VisualBasic.Forms.dll",
-      "sha256": "1f77ad5ae5899b78937f9deca4b5a35d07a58155fea27f5f2c2676619ced6e24",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/Microsoft.VisualBasic.Forms.dll"
+      "sha256": "9ec2b355dc54744ad583b95301e7b98e16a7398fd73a91e09da141cd4338f235",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/Microsoft.VisualBasic.Forms.dll"
     },
     {
       "path": "Microsoft.Win32.Primitives.dll",
-      "sha256": "637adb956e9e80549239f1707db3885683504efbfc2ed8ea93a3d187ef53789c",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/Microsoft.Win32.Primitives.dll"
+      "sha256": "01e04c9bae28f15661d0da411e959e305ef6d0d78a28eb938b3322e0473e0018",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/Microsoft.Win32.Primitives.dll"
     },
     {
       "path": "Microsoft.Win32.Registry.AccessControl.dll",
-      "sha256": "aa5d740dceb65becfa75efc8b02019a0990e41d5276c2bf50d07bffadbf9b182",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/Microsoft.Win32.Registry.AccessControl.dll"
+      "sha256": "4b1a0ca7289b0fac3c3b2271c136e15c36d99d48a25dd8df838cf61bad4553c6",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/Microsoft.Win32.Registry.AccessControl.dll"
     },
     {
       "path": "Microsoft.Win32.Registry.dll",
-      "sha256": "143a613fc7c87e09c02cac0cc1469f850120bed98c5a1602ad84fc42b6c1ae63",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/Microsoft.Win32.Registry.dll"
+      "sha256": "0d904208ba30d8808a4bbedd8e000bacf1a56417f6f725fc144f81a0c1d6097a",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/Microsoft.Win32.Registry.dll"
     },
     {
       "path": "Microsoft.Win32.SystemEvents.dll",
-      "sha256": "1fab4029b47ea6643f4bb8548b7f27a2e8b764d7ec239acc891f03eababdcec3",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/Microsoft.Win32.SystemEvents.dll"
+      "sha256": "ca7c2be566d070f4e8d61058dbb662c5fa17164b56afef51b2a4b1046629358a",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/Microsoft.Win32.SystemEvents.dll"
     },
     {
-      "path": "mscordaccore_amd64_amd64_10.0.1426.52326.dll",
-      "sha256": "4a9b277d882a52f19b89047748e6ab1043c1582f834b20423c8c7f16a76b6ea3",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/mscordaccore_amd64_amd64_10.0.1426.52326.dll"
+      "path": "mscordaccore_amd64_amd64_10.0.1526.53008.dll",
+      "sha256": "3eb536b8bd054c0b4a19332d25ffc90787f307b0367bae4dc222417d8107d247",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/mscordaccore_amd64_amd64_10.0.1526.53008.dll"
     },
     {
       "path": "mscordaccore.dll",
-      "sha256": "4a9b277d882a52f19b89047748e6ab1043c1582f834b20423c8c7f16a76b6ea3",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/mscordaccore.dll"
+      "sha256": "3eb536b8bd054c0b4a19332d25ffc90787f307b0367bae4dc222417d8107d247",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/mscordaccore.dll"
     },
     {
       "path": "mscordbi.dll",
-      "sha256": "31081748cdac21d8734422cb3188070c4f49cb9fd85051a7605bbb7337a7331f",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/mscordbi.dll"
+      "sha256": "d3c09b90b6599b15c37c6172cdc6f2e61d63c7c72922a49e4703a0668f8f9af9",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/mscordbi.dll"
     },
     {
       "path": "mscorlib.dll",
-      "sha256": "5ff7b9c14324371cab67e190165015103701045ebc36edcb8a829e5505c2c765",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/mscorlib.dll"
+      "sha256": "3b72dd3231822316d3f4d649a7c6db115c7829e40978d564b543c4d34f5c5c16",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/mscorlib.dll"
     },
     {
       "path": "mscorrc.dll",
-      "sha256": "9eb4ec98c78e698e0c25e9088a5670eaad1e12ab4df066eb3803c495dc0031ce",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/mscorrc.dll"
+      "sha256": "41ee8d8da7be90058ac9cf3be848871a9b78f60fe6caf82777ea9776ac85f75c",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/mscorrc.dll"
     },
     {
       "path": "msquic.dll",
-      "sha256": "7b32a336b638570bff7b2f4782ebdc05b8c70fac76fdb412f3e8a3c181c32a61",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.0/msquic.dll"
+      "sha256": "d363de7b6b08b3c68f0bc87ae74843cb152067a9ea589a265631895f41a0ca45",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/msquic.dll"
     },
     {
       "path": "NAudio.Asio.dll",
@@ -223,8 +223,8 @@
     },
     {
       "path": "netstandard.dll",
-      "sha256": "2844417955d5b11f8434fcc969f52bc09104f438ae2f4d5595c36c355d06e270",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/netstandard.dll"
+      "sha256": "6b7a22cce7004dea2d1747db1f150e2809afa7d41508b1b288f967ec1332f2f5",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/netstandard.dll"
     },
     {
       "path": "Newtonsoft.Json.dll",
@@ -233,8 +233,8 @@
     },
     {
       "path": "PenImc_cor3.dll",
-      "sha256": "2f0962a6475578924087f1de7b2849a1d5be1b830fc3374acbd9cce7f024a98e",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PenImc_cor3.dll"
+      "sha256": "7abbbf1f9c64c08e69dee3340b56623ff4809297bcba42d7c92fb3c3decf11d0",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PenImc_cor3.dll"
     },
     {
       "path": "PhoneNumbers.dll",
@@ -243,463 +243,463 @@
     },
     {
       "path": "PresentationCore.dll",
-      "sha256": "131faa87bce352c2c7ea02fa6d6c36533992fd77a3bf429d1145d21ef3650f1d",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationCore.dll"
+      "sha256": "dd98b4b78def920fc60026ad6ff84237a729fe0a698237107aec625043a69ff7",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationCore.dll"
     },
     {
       "path": "PresentationFramework-SystemCore.dll",
-      "sha256": "30039df602e7364c54b2ef49bdd8ee153e325f2dc9e137fca718bb9ab16934a2",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationFramework-SystemCore.dll"
+      "sha256": "8edb4073d02e3c3b488dfeed1467e4c16c350a2f51c3711e15cab212c9537381",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationFramework-SystemCore.dll"
     },
     {
       "path": "PresentationFramework-SystemData.dll",
-      "sha256": "f02b30a0a2e8918e84be93ece68aa8a51f372512af6eb7ba955bec1930808b37",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationFramework-SystemData.dll"
+      "sha256": "a5a1138e8556f714c61320f76d336f985c363a72234d605bab8e66b36c99b0da",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationFramework-SystemData.dll"
     },
     {
       "path": "PresentationFramework-SystemDrawing.dll",
-      "sha256": "a27ac0832a09c13f1f7ccbe70d5a114d0635fd8d011f14546db9c49ae1d78fa3",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationFramework-SystemDrawing.dll"
+      "sha256": "8b8e3881b31b7b6042fb416dddb77f32c9e7bc39f79e22143b01c769e0595663",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationFramework-SystemDrawing.dll"
     },
     {
       "path": "PresentationFramework-SystemXml.dll",
-      "sha256": "e81bafe5dd7325151f588ce2bf82fe81ed0fe27f286a505ed616ba5095426594",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationFramework-SystemXml.dll"
+      "sha256": "980c50cb01ae8a805b0396dccd1c858fb241a3e6fed1fdae0f1813a62b125bc4",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationFramework-SystemXml.dll"
     },
     {
       "path": "PresentationFramework-SystemXmlLinq.dll",
-      "sha256": "9c075eb3e7df4ee1445046c3f27de36e7f9ae57d168f2fdbd7fef05061240f4d",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationFramework-SystemXmlLinq.dll"
+      "sha256": "1c16720792cf6221c6b659d7fe3ef536695d4064f2f18d99846a862a5d317315",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationFramework-SystemXmlLinq.dll"
     },
     {
       "path": "PresentationFramework.Aero.dll",
-      "sha256": "a4deb0b746323c7a4bfca82628d34fa63c656e7f2a72614afbab005b669ca689",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationFramework.Aero.dll"
+      "sha256": "3bd6ab48e3d628cc39c66de139e72fdcc981d504496403bcdd23ee29a696654b",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationFramework.Aero.dll"
     },
     {
       "path": "PresentationFramework.Aero2.dll",
-      "sha256": "e376ad95948844888cef95741d1c14ed72cffee13e6d50e88d46c2ec8fb57535",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationFramework.Aero2.dll"
+      "sha256": "d09d44eafcbc49c647feeae25661d3052acb54ac7d07698ff714a76819a5d127",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationFramework.Aero2.dll"
     },
     {
       "path": "PresentationFramework.AeroLite.dll",
-      "sha256": "59f5915ac4db507d06d27ac6e7b00caf877d6bfb93e8ce03f7e001f49c9797c9",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationFramework.AeroLite.dll"
+      "sha256": "d0ff5ad7b8610fe20b54264956c8b47825d1a463ef7aac04f7023004657c3406",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationFramework.AeroLite.dll"
     },
     {
       "path": "PresentationFramework.Classic.dll",
-      "sha256": "3a9e76eccf36dc65ac13fde762a86d8e083683fdf3a783994f97e8c4389ae051",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationFramework.Classic.dll"
+      "sha256": "4fdb51fa0bb95702baf7538a89e1338ecfa645b71283ea8e415f59409528f089",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationFramework.Classic.dll"
     },
     {
       "path": "PresentationFramework.dll",
-      "sha256": "15ec7ac7eaecdeabf3bfb378711f2c45bcd8a59d77bcd8254b9e90b776385189",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationFramework.dll"
+      "sha256": "98fc9302e6d4c5116e6dfa27b5c88e373c13941ba3515f85c4520b86164d0883",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationFramework.dll"
     },
     {
       "path": "PresentationFramework.Fluent.dll",
-      "sha256": "502e8904dfcccbc8376373637e57d7f2f2158b0206959c13618d64e0030b0d47",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationFramework.Fluent.dll"
+      "sha256": "a7b4967a1dbb49ca618b432f7882e0463d24b2e141c26e11deae3589d17d5a13",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationFramework.Fluent.dll"
     },
     {
       "path": "PresentationFramework.Luna.dll",
-      "sha256": "a28201276091b94124a3b8b4b14f335fcb27944763ccc16e15af2426bee2eda1",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationFramework.Luna.dll"
+      "sha256": "18b18e9ed3fb501d5bed1a1c0f733417e719c2898ba59721244cbcf981686bae",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationFramework.Luna.dll"
     },
     {
       "path": "PresentationFramework.Royale.dll",
-      "sha256": "7fc301d611b355b72c6b73c796c782244df8a9fd3c0dc770caeacbe82eac0a4a",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationFramework.Royale.dll"
+      "sha256": "203e7094b7dafd3f367563206f8733976d486d9ca368d318eae423ffeb02b16b",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationFramework.Royale.dll"
     },
     {
       "path": "PresentationNative_cor3.dll",
-      "sha256": "091609705a031d5832f21548291c2670f06eadd781d465d3e1a5fad3772adc91",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.0/PresentationNative_cor3.dll"
+      "sha256": "931ae412f521932b91db1fac7a10c1a5690721b08a5f6c86b767b5855f8b57db",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationNative_cor3.dll"
     },
     {
       "path": "PresentationUI.dll",
-      "sha256": "eb5586e0bee84b931e132bb4b674e8881d4d4ab0453e3e37c799f7f7ab9939b9",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/PresentationUI.dll"
+      "sha256": "89f61ea3fe70dbf0e8b49891acf16e1df70ec5629f758d033b819d52fc07df98",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/PresentationUI.dll"
     },
     {
       "path": "QuantaVortex.deps.json",
-      "sha256": "5065901a867bae5674e6361cb69d133a867976266a695d366fb4ae6e2e2738b7",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.5/QuantaVortex.deps.json"
+      "sha256": "7bf978708b39fa01731e0a5deca8e917375ea85f48df221e11f1a25bcf4bfcc1",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/QuantaVortex.deps.json"
     },
     {
       "path": "QuantaVortex.dll",
-      "sha256": "d63bb556065e530eb4bb52fb8d49346e6311b55409aa214f04a4f61a92a679a6",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.5/QuantaVortex.dll"
+      "sha256": "1590736634da4f943759a91b785d05e314a52a594269f95ea21cc7573bab86df",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/QuantaVortex.dll"
     },
     {
       "path": "QuantaVortex.exe",
-      "sha256": "6f40b2882ff629952d92d71fd3099b02d88214ea50eea3e874bd633f15c93eb6",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.5/QuantaVortex.exe"
+      "sha256": "4c2e9cbee910eaaddb8325c38ef122762afd0e48b4b5bd14fc8cbd265014e753",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/QuantaVortex.exe"
     },
     {
       "path": "QuantaVortex.runtimeconfig.json",
-      "sha256": "f93088763df733474d8df16646186166e13deab5d67f2be583356c75a31207c0",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/QuantaVortex.runtimeconfig.json"
+      "sha256": "90ad7933e57167dca2b7eb7aac4988c540fec9d53fc1d31a0b2f451d0e866e9f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/QuantaVortex.runtimeconfig.json"
     },
     {
       "path": "ReachFramework.dll",
-      "sha256": "ce0e6c399dce33ce64d8c9591a43f390a39654a04e9876c6f7ac7718ec600c31",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/ReachFramework.dll"
+      "sha256": "9781bba218ac677414787441f71f83c98e1d6361f4fd2a7c627f674ebc7b8987",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/ReachFramework.dll"
     },
     {
       "path": "System.AppContext.dll",
-      "sha256": "b03e016fa01d7cc9723044c7020940779e4af59e29bdf47f72bc6ed9d9b1d257",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.AppContext.dll"
+      "sha256": "5824233c5a6129f5741e1e0bd14f60a58a38600bac384dc8b3cd09f969d67543",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.AppContext.dll"
     },
     {
       "path": "System.Buffers.dll",
-      "sha256": "9bd4590fa18b9a6509efb5147158a6abbe4799e82e0efa9fa240102b6084872a",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Buffers.dll"
+      "sha256": "b569db17c9a66433310a3b71a86157f025ae573f60d4bb4e20e5d1c3cac94896",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Buffers.dll"
     },
     {
       "path": "System.CodeDom.dll",
-      "sha256": "4ec8ebe59c797cb076807450e8920e9b1da3c3b89ff3b0ea14bc7b42e63aca53",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.CodeDom.dll"
+      "sha256": "011438b9d99d189ddecfaeb6f5439a447a186d6c8f90c1ae20ffea8e707ce01d",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.CodeDom.dll"
     },
     {
       "path": "System.Collections.Concurrent.dll",
-      "sha256": "7f2ac0ec3bb9425017006cc750dc94a3c37ed175ba2f4eaa3f8f8e5cf35472e0",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Collections.Concurrent.dll"
+      "sha256": "00dcf6500d5a0796ec5878e5cff60f15bba20bae3c6d574e0a194e4c2089839c",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Collections.Concurrent.dll"
     },
     {
       "path": "System.Collections.dll",
-      "sha256": "78d429a901a73a09cda6037befaa56b79bfa557000b2a69ba1c1210253c0b21d",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Collections.dll"
+      "sha256": "07dedb131e9d8707a8025669f2b394ce512be868817fd47bc107dc9e8e4645d3",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Collections.dll"
     },
     {
       "path": "System.Collections.Immutable.dll",
-      "sha256": "ce2385891f525991c59d99a86cfaf8d5a81c56f24b01a433f42eb85071832121",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Collections.Immutable.dll"
+      "sha256": "9bf7f6c680bbb73d4412a3319368ddb8e7b58c6a6358802b738e3c2cdc5574d2",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Collections.Immutable.dll"
     },
     {
       "path": "System.Collections.NonGeneric.dll",
-      "sha256": "82ab716ab740669598d8cda36a92690bcc4b01ebba8b21c0c4f0a7a8ee1d9248",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Collections.NonGeneric.dll"
+      "sha256": "61bb3ddb69a1649ab3a77d5c9680532e41cf0596d347fdb9e43cb4729b2a6cdd",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Collections.NonGeneric.dll"
     },
     {
       "path": "System.Collections.Specialized.dll",
-      "sha256": "d9ed158ef29df6146151d13260ddbb2310da7150eb98c2637ce91d057f7786cb",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Collections.Specialized.dll"
+      "sha256": "1340913256353e85e0032196d5ba93507a190cd252686ffc19d5a5fc6afbb3d4",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Collections.Specialized.dll"
     },
     {
       "path": "System.ComponentModel.Annotations.dll",
-      "sha256": "f2c3fda351505065effbb42e175e50b4c9bcb4c4f560ebacc868d50d29252eab",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.ComponentModel.Annotations.dll"
+      "sha256": "b3321a78a4d201096915ef125dd71579e88ae7e91dc8717245710f2dd2588476",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.ComponentModel.Annotations.dll"
     },
     {
       "path": "System.ComponentModel.DataAnnotations.dll",
-      "sha256": "f7675a194e2f444670b94d3d3866dd3dd16b48b332cc5811268ff903e6c17a65",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.ComponentModel.DataAnnotations.dll"
+      "sha256": "0b47479c27b050e90cc0c232561781f71a85df75686758eff459890e73045d81",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.ComponentModel.DataAnnotations.dll"
     },
     {
       "path": "System.ComponentModel.dll",
-      "sha256": "72b3608363e47f2cf3cf3fc9fe2fcefb760e5292ebb9d650fa4ced3896dab5f9",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.ComponentModel.dll"
+      "sha256": "e6a85ff45d7ea39b809610331d1350275515ff840bc2cec5a4d352f76a000f8f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.ComponentModel.dll"
     },
     {
       "path": "System.ComponentModel.EventBasedAsync.dll",
-      "sha256": "d060e7f58feb609db4f47e2a6da25c4a9b406b97589004d4022d31d673aacc52",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.ComponentModel.EventBasedAsync.dll"
+      "sha256": "0debe0eb6a38fb8f92ec7b58df01c742abb300ac71679e17a6bd42a9740499f2",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.ComponentModel.EventBasedAsync.dll"
     },
     {
       "path": "System.ComponentModel.Primitives.dll",
-      "sha256": "953db884b5edfc396ed4036413240e538cdbb858c06354d976d7b2e6ccce7167",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.ComponentModel.Primitives.dll"
+      "sha256": "088544116f6c6fc7c2d06ed33d580a0143fcea73c1f14aa9b83e54d441f6e2ec",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.ComponentModel.Primitives.dll"
     },
     {
       "path": "System.ComponentModel.TypeConverter.dll",
-      "sha256": "8faabcf0ea88a11425d247b19d9cc8a64a78a7c07ff977854cf4a9166e0415b7",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.ComponentModel.TypeConverter.dll"
+      "sha256": "cb58d0133e1db4e85ff6502a55ac80160b7f06bef147b3970d01926075d0b588",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.ComponentModel.TypeConverter.dll"
     },
     {
       "path": "System.Configuration.ConfigurationManager.dll",
-      "sha256": "89f3fbf13708e1baad3e47ed53b66def64fb9e0858e8e025a96a48c770d64e66",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Configuration.ConfigurationManager.dll"
+      "sha256": "9a1e33236d4a74c76241a91acba60522fc2e10e4f6dd8753c1c756e1a761fc92",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Configuration.ConfigurationManager.dll"
     },
     {
       "path": "System.Configuration.dll",
-      "sha256": "c53f9278c6889d8562d616106413bf50198f452316b4c5002100c568d541428c",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Configuration.dll"
+      "sha256": "1f7c4f09bd5eebb988c7f6b16db293260a7ffdaf30e407ee44d1e492e83ae78f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Configuration.dll"
     },
     {
       "path": "System.Console.dll",
-      "sha256": "8be68e4cb2f0b64b5f37f7a7aa82db2ae1648115a9b7b9381a3cfac7cdb4aeb5",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Console.dll"
+      "sha256": "e406f27a12fabb43798d5b32238ab1c34ee10739102c150eee50bc646a51e042",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Console.dll"
     },
     {
       "path": "System.Core.dll",
-      "sha256": "f1dcf1577c6a675f1c85ee9f13d103495ce123ed232001646f4132d76c1480cb",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Core.dll"
+      "sha256": "7828fa13325f9b97ddd8d8e6dcb1cc54de1afc5fb2dc69a29f86ca686fb8e04c",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Core.dll"
     },
     {
       "path": "System.Data.Common.dll",
-      "sha256": "e6be5f74d117b7300523041ec239d2c7b64fc495ef954f48f81ca71507e510c6",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Data.Common.dll"
+      "sha256": "92f99d39c9df497047c2a1a5ed126a5025e79d03908170be6dc6505453a27a1d",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Data.Common.dll"
     },
     {
       "path": "System.Data.DataSetExtensions.dll",
-      "sha256": "65bd4ccac3f6f062a68d2ff797bb3908b7f21f908c95a1e85729b8c5bbcb3b87",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Data.DataSetExtensions.dll"
+      "sha256": "f7dec6629d252f03e1c90e0a2ead24e482a2a24914101710391aba6dc8a453c7",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Data.DataSetExtensions.dll"
     },
     {
       "path": "System.Data.dll",
-      "sha256": "dc01c232769d86816af9d67e492902487bfc87f787f811ca098f42f4988ad789",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Data.dll"
+      "sha256": "5f1d2575f0a94826b2cc722be1548929a2756a5d9f8009c3e2235da400fddd9f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Data.dll"
     },
     {
       "path": "System.Design.dll",
-      "sha256": "d25d182067c375f7bb6351e3ad05129f862e3547688965dfcad643a2e0e5e216",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Design.dll"
+      "sha256": "38e1692b3a318305e414e1a90ddfc50c31f7e94b2f359507e95c8ee2ff865f31",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Design.dll"
     },
     {
       "path": "System.Diagnostics.Contracts.dll",
-      "sha256": "baeabf6461eb78165280fe2a0fca951146de0d8f672ec20a159aa1f431bb409a",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Diagnostics.Contracts.dll"
+      "sha256": "7d564319c9c214c9b0c023fa3152242a1cb57b1ba1859a4b04dadc78c332d51e",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Diagnostics.Contracts.dll"
     },
     {
       "path": "System.Diagnostics.Debug.dll",
-      "sha256": "ba04477089ee6fc9ae8c2a8e711905fe1d7a113c785cb168d28eccaed435400b",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Diagnostics.Debug.dll"
+      "sha256": "54340793a5d2f86aedc1573f0c438bb53ff810c13ad839362fe153a560acb9bc",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Diagnostics.Debug.dll"
     },
     {
       "path": "System.Diagnostics.DiagnosticSource.dll",
-      "sha256": "c84547ea80b944c4683901e03c2e0c00e462a7b12a3657f5f3e1474a5d52edaf",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Diagnostics.DiagnosticSource.dll"
+      "sha256": "8048c2af87406c3573d09c78696171ca6f3bb155fac3f7684e01406bba61e700",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Diagnostics.DiagnosticSource.dll"
     },
     {
       "path": "System.Diagnostics.EventLog.dll",
-      "sha256": "4ac09a562b9db830e33ba9c4dabf61c526993304d92a568d334ec95683c2a739",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Diagnostics.EventLog.dll"
+      "sha256": "963a6784919c68f7578a6d1763520bc80dce329143b2fd6e18d972845c87cc56",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Diagnostics.EventLog.dll"
     },
     {
       "path": "System.Diagnostics.EventLog.Messages.dll",
-      "sha256": "403a772d71ed4a5f537bac3e02746f5acc4a13d73bd895fc564af4866cb0e7b6",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Diagnostics.EventLog.Messages.dll"
+      "sha256": "c03238dc0843945462d9ec0abb80478eafbcb71e94e254dfddf15854d1dd1233",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Diagnostics.EventLog.Messages.dll"
     },
     {
       "path": "System.Diagnostics.FileVersionInfo.dll",
-      "sha256": "b86967674838e9e7465e171d334f6b970720ebcf005326e45c1c08e5720a0054",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Diagnostics.FileVersionInfo.dll"
+      "sha256": "16257d9fd42996b0e12e7a0a2da8dcebaf05cc75ca6cf33e591790a10a69598a",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Diagnostics.FileVersionInfo.dll"
     },
     {
       "path": "System.Diagnostics.PerformanceCounter.dll",
-      "sha256": "fa2027c3f17137ea92a00361521f29ea41ee1fa0af7b9475b2e8d311d95c0338",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Diagnostics.PerformanceCounter.dll"
+      "sha256": "bd12a3657af54e66cd26d2dd7709ed3e040c9365d2798fe58bae9cc954558d6b",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Diagnostics.PerformanceCounter.dll"
     },
     {
       "path": "System.Diagnostics.Process.dll",
-      "sha256": "1acaee1d612a45f2f287675b5b84defed1b34a90cc659641f97043f45076fbe7",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Diagnostics.Process.dll"
+      "sha256": "126bd07fb3a59d1880d1d5ac11ade6e161932535eb5104550c4eba1d0abbfef0",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Diagnostics.Process.dll"
     },
     {
       "path": "System.Diagnostics.StackTrace.dll",
-      "sha256": "c464ff65bb7a1ef7e70b0c610aea951e8f71045cfde50602832969aa02253b6e",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Diagnostics.StackTrace.dll"
+      "sha256": "d1e815e1fa1aebdb63bab5c1878ddba84dd4c0e837545ff83d593620e054cca4",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Diagnostics.StackTrace.dll"
     },
     {
       "path": "System.Diagnostics.TextWriterTraceListener.dll",
-      "sha256": "a1656873dae8b3f2a56714f5a9bcf179e8064a992943cd0b275e83310fd4edff",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Diagnostics.TextWriterTraceListener.dll"
+      "sha256": "a2cc28d05d8b7a2f0d224b6c9a77d9a546d69029aad266a1a6ef33c4dde33f4f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Diagnostics.TextWriterTraceListener.dll"
     },
     {
       "path": "System.Diagnostics.Tools.dll",
-      "sha256": "dade40a11c2594fc03c84d119050f8b4281077bbc28298e3c2f6d96673cb0667",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Diagnostics.Tools.dll"
+      "sha256": "a39e302a28f1f35cd9cd975c52358c7796330080920ddc4dcd3b336760b769fc",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Diagnostics.Tools.dll"
     },
     {
       "path": "System.Diagnostics.TraceSource.dll",
-      "sha256": "248c392f7df6bd5de9be9411dfbbd61fd6ae9ea6f896eb8a9dd6445cb54af2f2",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Diagnostics.TraceSource.dll"
+      "sha256": "b2663087d8cf28ca42851a67213a44b6d608f5676e2e0dda0b1da14f371da723",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Diagnostics.TraceSource.dll"
     },
     {
       "path": "System.Diagnostics.Tracing.dll",
-      "sha256": "b8274d672ee21b7ab2b579aec0c55795cb9fb3e1f15e9b3c2ee07d90260a3fa2",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Diagnostics.Tracing.dll"
+      "sha256": "a6dccae8d2c8ecddbc6c53d70f58daec02b45431edb4affd74d9626cfe073d07",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Diagnostics.Tracing.dll"
     },
     {
       "path": "System.DirectoryServices.dll",
-      "sha256": "1895e4441cb625926992b763995f8add7d9b6aa955c8bdb04a704ef652f22bf8",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.DirectoryServices.dll"
+      "sha256": "3516b5024c20c9bd91c0dd0031b71e20dad648757e38cceaf3e3896c0916b74c",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.DirectoryServices.dll"
     },
     {
       "path": "System.dll",
-      "sha256": "ea77299c8ae8751e2868343efc838167b2612c58863690b83692de4d66a34578",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.dll"
+      "sha256": "22226debb0d6601d54f69ca122fd65af07bb869a6f8cb3141374bce0705e859d",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.dll"
     },
     {
       "path": "System.Drawing.Common.dll",
-      "sha256": "f674f108deb97b3bd7bca94a444f06053f15abfe69a0c14611fd8a9e8b4756bb",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Drawing.Common.dll"
+      "sha256": "ac603599f35d7d8389cf91fd407f72cbbc5896274b4f8383cb47dc67f671f03d",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Drawing.Common.dll"
     },
     {
       "path": "System.Drawing.Design.dll",
-      "sha256": "a6060ef27a2f6036bb88fc4a08f2e5d664acdabce8edb6f1bba86383005a9236",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Drawing.Design.dll"
+      "sha256": "2ea6eef09fef23d0ba0704c21b5a76c342006e4fb9cea9bdc948cc7927eb61af",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Drawing.Design.dll"
     },
     {
       "path": "System.Drawing.dll",
-      "sha256": "3271eab17b8f78e57ce3488c3b14feacf1e3b3e9cee9c7cd38a0ab2294076233",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Drawing.dll"
+      "sha256": "790a6025caafc9d21cd9cbbe438b70c4b0ad781b4fb9e210e1f50868a4dff42f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Drawing.dll"
     },
     {
       "path": "System.Drawing.Primitives.dll",
-      "sha256": "5f04571de46d5defec5e946b618b7b1b10b9c613492a8089ba926d3dad0c6916",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Drawing.Primitives.dll"
+      "sha256": "f86fecb7b6d545d57f4584f1c6dd499a747c760afc408b5d4f33a0a22813257f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Drawing.Primitives.dll"
     },
     {
       "path": "System.Dynamic.Runtime.dll",
-      "sha256": "3d645a280ed6d073664f229842847d8af2dc2a7126ccf27c5eeba2c55c08286d",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Dynamic.Runtime.dll"
+      "sha256": "02b2c3fd58f793718fd4a0707993b3cfac272541166ada7b0373902fe5fc6384",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Dynamic.Runtime.dll"
     },
     {
       "path": "System.Formats.Asn1.dll",
-      "sha256": "614c4e1729c2011b1e40424d7b00b3dd2b76ca7abb438c62d93048c97d9ad44a",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Formats.Asn1.dll"
+      "sha256": "dddde5e0942e6ed249f905d5d58bba797756477fe3424c94bd60abb73e95bc8f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Formats.Asn1.dll"
     },
     {
       "path": "System.Formats.Nrbf.dll",
-      "sha256": "2234f86d5fc9b7dda453b5169ebc796f6d70545789b29ed7e417e0f66dd10ad6",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Formats.Nrbf.dll"
+      "sha256": "7adf49f2d9d995a8b5df5c5345df23d78b33666579eea906329d18d8852f59ba",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Formats.Nrbf.dll"
     },
     {
       "path": "System.Formats.Tar.dll",
-      "sha256": "d8552ece59785ee1790ed8d2bdad03c0059c26a461f19c76d215c24aff8af190",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Formats.Tar.dll"
+      "sha256": "0a49e083ed13e4dde812dc870e26f87e1e86a1b0592a661ed498ee49a274c2f3",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Formats.Tar.dll"
     },
     {
       "path": "System.Globalization.Calendars.dll",
-      "sha256": "cb2a60039ed7a7a797d133ecee1755185305632b8c78d62dcaf0d2ccb4e15ed6",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Globalization.Calendars.dll"
+      "sha256": "d169ed333b4bab2d6f9ba6a0fc9e4f1a8301e97e9c265a46d949ea5651080c0d",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Globalization.Calendars.dll"
     },
     {
       "path": "System.Globalization.dll",
-      "sha256": "e374eb513cb207833143ac4967155589087e4fb71a8ae9108ee1d64596b67484",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Globalization.dll"
+      "sha256": "bdeb8d26d917976915190c6213907967b5a2ce83b7c575b67a71d121993dfd24",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Globalization.dll"
     },
     {
       "path": "System.Globalization.Extensions.dll",
-      "sha256": "7d27ac98541e7e6e72dab31aed4055fc9435b777bfce0f50722440601efd77bc",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Globalization.Extensions.dll"
+      "sha256": "4a5ff15607bb3af1016a471eb2e3e93b94ab60da4b862de5de9aea27fb1ddf8a",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Globalization.Extensions.dll"
     },
     {
       "path": "System.IO.Compression.Brotli.dll",
-      "sha256": "b3525059b5751482765b660d86d90de7e9728707c65d9cc5a63f1152ec43a952",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.Compression.Brotli.dll"
+      "sha256": "4453592a0674b86b0cd41bf3e021b22b3e118b7598926d5df4676da1a8ce24e6",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.Compression.Brotli.dll"
     },
     {
       "path": "System.IO.Compression.dll",
-      "sha256": "5f7c0695725d3485c86d0bf445c99be1fd320f17b11048a905041ff187dd4cbc",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.Compression.dll"
+      "sha256": "8637cdee8cb539b4dc492b775805c6611b3a21226f13faa91babbb427e931fcf",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.Compression.dll"
     },
     {
       "path": "System.IO.Compression.FileSystem.dll",
-      "sha256": "3fab44511b3e88c31430c987223f46c71dda6f890a2d6ecb7b29031ccc4b6b5e",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.Compression.FileSystem.dll"
+      "sha256": "889ecc7a7c5b44071aab2826fd6d6b8dad8b88ea04119870a3e4f2caaae95009",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.Compression.FileSystem.dll"
     },
     {
       "path": "System.IO.Compression.Native.dll",
-      "sha256": "ce43bb776a6df4abe190d0e77096046475709f8e8b0c823e10cb7b39099c32a4",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.Compression.Native.dll"
+      "sha256": "68d68e5aad37470310f2b723afeda6447cf53746ad8e3ffabf44cda8cdcda6bd",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.Compression.Native.dll"
     },
     {
       "path": "System.IO.Compression.ZipFile.dll",
-      "sha256": "02096ce99b1fef365d4ba9c03edf0e18f7981dac6943ab56676ad66d0bb2c9ff",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.Compression.ZipFile.dll"
+      "sha256": "5534bfe9bccfb28357b85bb4b9f8692a25aeff40c03951813f55621f333bc5b4",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.Compression.ZipFile.dll"
     },
     {
       "path": "System.IO.dll",
-      "sha256": "7696915987cd96348e15e6b230394a9042e278baf26d07d2414b99e8a66ce969",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.dll"
+      "sha256": "2699ce957e080e2fa5f87cfedfc0d469475fd8d1ada1f5db09c48a085c2282e3",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.dll"
     },
     {
       "path": "System.IO.FileSystem.AccessControl.dll",
-      "sha256": "b14b8ee22bd83e07c6a004179b70aa7b2958791aef5e834c5de72c49308419fd",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.FileSystem.AccessControl.dll"
+      "sha256": "c692a48ab5d7ef5389af22fbeafaf44a7a495eac4d0e9d18f5cedd8a691818b8",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.FileSystem.AccessControl.dll"
     },
     {
       "path": "System.IO.FileSystem.dll",
-      "sha256": "1fdccf62b58857da2d75f26f0fa31ce342e035e08b61f08a439088834c25a650",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.FileSystem.dll"
+      "sha256": "b2b09f39e7cb61dddb3658d95a4feb62498d25a9a477a1e11f5faf36d829a19b",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.FileSystem.dll"
     },
     {
       "path": "System.IO.FileSystem.DriveInfo.dll",
-      "sha256": "1dc8cf48e1bf26700064f54e510fab4ad0f5482ad113261a71807f9c194180dd",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.FileSystem.DriveInfo.dll"
+      "sha256": "b590790f7378243adeb02003911506491a9b76dc3d2b01acd5b7dc485a0c76bb",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.FileSystem.DriveInfo.dll"
     },
     {
       "path": "System.IO.FileSystem.Primitives.dll",
-      "sha256": "a72218414270188a3d11fd291ff63c407f65f0a4ff8ebaa8351990649fdaa9c5",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.FileSystem.Primitives.dll"
+      "sha256": "0602e2f6227d8a0842bba942fb84c9a68331266802c449af9e11aeb45f9193fe",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.FileSystem.Primitives.dll"
     },
     {
       "path": "System.IO.FileSystem.Watcher.dll",
-      "sha256": "c60472fbd6ff9bb4a909605ab9fd08462eeb1cb058cec3deb49a21f84e4ab602",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.FileSystem.Watcher.dll"
+      "sha256": "0ffc38c087054451077a66e4c7f3c5b35869ef7911b5cc1598e7939ef3879a07",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.FileSystem.Watcher.dll"
     },
     {
       "path": "System.IO.IsolatedStorage.dll",
-      "sha256": "be0350b4aa7e08c5a88a0d887aeee22e11144dc73f10805e36b2bb21440a6298",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.IsolatedStorage.dll"
+      "sha256": "aac0d8b2736ec46166bef6f2796b6f621af686552326f3e7e73921b7792989dd",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.IsolatedStorage.dll"
     },
     {
       "path": "System.IO.MemoryMappedFiles.dll",
-      "sha256": "1c60d7b873037f161663cc1f98ccadad1493195952b3f8dd318468ac451ac4ae",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.MemoryMappedFiles.dll"
+      "sha256": "eb75d6a39e2babc14f70c12b1dbcdb57fb8763bd79d038c80b21182689b70f50",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.MemoryMappedFiles.dll"
     },
     {
       "path": "System.IO.Packaging.dll",
-      "sha256": "31c2da0cbc8db6bdd13f644a1a6c45cc04f590708824fde9555827c22550f9f3",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.Packaging.dll"
+      "sha256": "677d1647c54627e092a898f3ce63740f3ca7335834312411835be950a9aee698",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.Packaging.dll"
     },
     {
       "path": "System.IO.Pipelines.dll",
-      "sha256": "0306263c46f0fe7ebe87f4427d3365a23e92faed787b81c54337349688662629",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.Pipelines.dll"
+      "sha256": "876f3ff1e05892226c1f0363468cdfda8f023b21400ee6177a56a1405914e1aa",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.Pipelines.dll"
     },
     {
       "path": "System.IO.Pipes.AccessControl.dll",
-      "sha256": "e7af8e95bc18598a4cf42daae14d61518bc9944ed68c11a0742765419f04f2c8",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.Pipes.AccessControl.dll"
+      "sha256": "e34322b26ea5aca715c6f92c3177556a02083e82d561ea90f37a12caaebe90d3",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.Pipes.AccessControl.dll"
     },
     {
       "path": "System.IO.Pipes.dll",
-      "sha256": "e631dad2c1c1657f40b512d15ed4a636d20341e8a0c6df34f2cd7d9b20848836",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.Pipes.dll"
+      "sha256": "ad25ec1fd00def55631c6ec891b3bd270b80ce1754f90d4190f2caea28b8b842",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.Pipes.dll"
     },
     {
       "path": "System.IO.UnmanagedMemoryStream.dll",
-      "sha256": "ee80874913ba2b3dc55f05ed18043ef40a42cec0c2095a68a2825ec66e069c25",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.IO.UnmanagedMemoryStream.dll"
+      "sha256": "e3b1ba5a4ff28ee788f1e88dfbb50762135a7c29f0adb93dbac9ac5284dec769",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.IO.UnmanagedMemoryStream.dll"
     },
     {
       "path": "System.Linq.AsyncEnumerable.dll",
-      "sha256": "2d74c61b46462f83d17c46fbda7087977d293bd0f6808742910d0f6a29d5f5e8",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Linq.AsyncEnumerable.dll"
+      "sha256": "e4a6fcc5bfc7d9b9038e3a2d26e17aa9244b7b6a25b10c4ce3cf205689661040",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Linq.AsyncEnumerable.dll"
     },
     {
       "path": "System.Linq.dll",
-      "sha256": "1c6886fb239a6af59da0dc1561d9f010e2e983a1e826d6e8f8a61f7ea42a3af1",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Linq.dll"
+      "sha256": "dc992ba1c1bac514d14cc923c154a6466be5a250c2b02c220f8f5d63074718e9",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Linq.dll"
     },
     {
       "path": "System.Linq.Expressions.dll",
-      "sha256": "eb9139d158b544c11b65cd32c6bfbbc2a11bfe5e9ec61ecc94999843afd5cd2c",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Linq.Expressions.dll"
+      "sha256": "a4fcbd909bb6fdd8a058c06f23bd149a9dfb0b9462c2f757dbbc1da9dfd583e4",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Linq.Expressions.dll"
     },
     {
       "path": "System.Linq.Parallel.dll",
-      "sha256": "162297aa003a7a0951b3333418584f2de68d9a31146e0c4ebbf3a275ef250ee4",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Linq.Parallel.dll"
+      "sha256": "adea4cf143f5da17a6d34bbd786deb47ec299dd6010f844dc9d53c386f4740d4",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Linq.Parallel.dll"
     },
     {
       "path": "System.Linq.Queryable.dll",
-      "sha256": "03fd086266f5ed63a077df4fdb5c69ce08799484aed94485965604148fc44461",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Linq.Queryable.dll"
+      "sha256": "600e77c705bf8550dbf0d1c3965020046424537362c3f76234feaeb12cc69844",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Linq.Queryable.dll"
     },
     {
       "path": "System.Management.dll",
@@ -708,638 +708,638 @@
     },
     {
       "path": "System.Memory.dll",
-      "sha256": "5bbec55d9b01c664055180840b651b1b1f01c15f7f45ee84192b95a09f2c355b",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Memory.dll"
+      "sha256": "ad367e1b7b733aa840cd6595ead967acb9fd9969cf644e06689bf2e841b515a0",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Memory.dll"
     },
     {
       "path": "System.Net.dll",
-      "sha256": "1bb00c4e169c0a20ad8763f4105204c221b97e037464b5bacb6ec4b9d40e0ad7",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.dll"
+      "sha256": "9966e1605fda50d083beaa307bcdb9daf0d8b7bae84771265d8c44534748ffd8",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.dll"
     },
     {
       "path": "System.Net.Http.dll",
-      "sha256": "fc7ad004bdaca8763dcb23ab3a5fb01c9aed9735f678563f4f03254c9c956f8f",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.Http.dll"
+      "sha256": "2db574037fe8cb2465043d080677d64c2b0ac0e4bb3944e6b6e84218c65d691c",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.Http.dll"
     },
     {
       "path": "System.Net.Http.Json.dll",
-      "sha256": "651a91c2658632929ba7f50d415b2db6151fd96969be0b47e4f9672d648ec86f",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.Http.Json.dll"
+      "sha256": "354c0900786b9614bd89130888542b2098b1968ebb1a3bf838c82bbc0fb0211f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.Http.Json.dll"
     },
     {
       "path": "System.Net.HttpListener.dll",
-      "sha256": "5e514d43d23325ceaeeabc00906f6f782424e8b2b01fc050ede60559a8202851",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.HttpListener.dll"
+      "sha256": "3ff234307783f345d9b11946bf1b8cdcac1f761e58526563d96392acb2612ff7",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.HttpListener.dll"
     },
     {
       "path": "System.Net.Mail.dll",
-      "sha256": "b65a90cdfdc51ee4a5c2cd4e0764ec42b46c8e098aaa6d4f57e8e8c3fb3560aa",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.Mail.dll"
+      "sha256": "be2372646d6bf42afef16f9fe5c3514577ca8aa99b3d667fe7c808a5999cab9a",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.Mail.dll"
     },
     {
       "path": "System.Net.NameResolution.dll",
-      "sha256": "cc5b82c8101e3af2ab05dea804d333109f954f32ec49a9e4e71e3679ef4d7d58",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.NameResolution.dll"
+      "sha256": "7bbeba9120a3ece73bd39fa2539750695f37815c8c6411c190cd20d3493bfdca",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.NameResolution.dll"
     },
     {
       "path": "System.Net.NetworkInformation.dll",
-      "sha256": "3b97a77bab7f4a5215b12b7d0f16d47d6a617bcafa59d6e4b9efd3b695bbe0f7",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.NetworkInformation.dll"
+      "sha256": "499f0d2788382e9e628c3c82f57bf0dd8e86d7cc00b70765bca5153315eaa10f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.NetworkInformation.dll"
     },
     {
       "path": "System.Net.Ping.dll",
-      "sha256": "2b91becc5ea71a9b91f544df76ad0c5a29a87798484b37b9c2f05a8a598f1ae3",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.Ping.dll"
+      "sha256": "ce93405cf2004efc69da60f2eba371bf6461631e8d37365209f74516dd917113",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.Ping.dll"
     },
     {
       "path": "System.Net.Primitives.dll",
-      "sha256": "01d8bef670ac4265708686d37076d8d21daf3152cd0e7b2aa264302c369f70be",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.Primitives.dll"
+      "sha256": "607bcbf14bebe5643257d26d67968e16cbe6b02180e7ff8d337b428aaa80d52b",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.Primitives.dll"
     },
     {
       "path": "System.Net.Quic.dll",
-      "sha256": "ae641f56bcad5c06551f90b855d7a61c9bd401d0c0a9985ccd662da860c3d5bb",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.Quic.dll"
+      "sha256": "01f534df790ac9e11cf79e0e69c42cfc2dfab44c3da8c87d7d4af69188ff9307",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.Quic.dll"
     },
     {
       "path": "System.Net.Requests.dll",
-      "sha256": "5e462536c5b743dbef0522174a576ecb7be0dd52c5074e64b7ca73bc7dc570d0",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.Requests.dll"
+      "sha256": "83586745515c0fd0e5d48248871fd9f7225657de5595c8b48e4d6a88bf4efeec",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.Requests.dll"
     },
     {
       "path": "System.Net.Security.dll",
-      "sha256": "c03a6cba2d1e841f78293188b8356e0890a03ad9860eb5f602e69ac8ddd253c4",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.Security.dll"
+      "sha256": "5ca4924950689ade61055daec5fd99d9f617acafabdd5b21c09e4329195909a7",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.Security.dll"
     },
     {
       "path": "System.Net.ServerSentEvents.dll",
-      "sha256": "d39e3896fa6e4b42dcb6aabace1e9d2f8c15c6ecfe10868668dd9de119aa675b",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.ServerSentEvents.dll"
+      "sha256": "324b0f8d305c967adccce3f126bf470e8aaa0a62d84695f71feb700f741d0abf",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.ServerSentEvents.dll"
     },
     {
       "path": "System.Net.ServicePoint.dll",
-      "sha256": "dc7433871738ffb8ce7f7963cee7fadc2103ab4b61e461a70e60d848625ae297",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.ServicePoint.dll"
+      "sha256": "678104fe7e696b9b182734ed4bbde61f23e8466c942a68baa9f9e504781aa978",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.ServicePoint.dll"
     },
     {
       "path": "System.Net.Sockets.dll",
-      "sha256": "7e8787c401641f3d749847c552ad8c8c600896e1aaead24c93440039801dc98f",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.Sockets.dll"
+      "sha256": "6ee2e8c007d307d94dcdb9b1864c0894ca1621c51f43d2683981cac4f7823b7e",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.Sockets.dll"
     },
     {
       "path": "System.Net.WebClient.dll",
-      "sha256": "8cd16344c501ab69ee11eb1108efb37d4c789de9bf421bb3e8703800ca1a8b1d",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.WebClient.dll"
+      "sha256": "6d34f1715cbbb24445b88d3fa62bde425835471b72b04a6a20e2f96dc356a96f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.WebClient.dll"
     },
     {
       "path": "System.Net.WebHeaderCollection.dll",
-      "sha256": "f5973c353b9204e5c1cceec843707c7be368293428d52f62bc746400346103b3",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.WebHeaderCollection.dll"
+      "sha256": "31e1ee3ad85465b84e818a903e0e87ab86b7b9c8943fea7136e13884f555cf8f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.WebHeaderCollection.dll"
     },
     {
       "path": "System.Net.WebProxy.dll",
-      "sha256": "9bb235262aa0f2530fe8cadf095432438746dc3bf5d1090caa7d0eb4ee2dca7f",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.WebProxy.dll"
+      "sha256": "3e0fff6d5a0f0fcd6fac449ec6f81ab4bbb65bf4d1844097264de03c6a9e12b5",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.WebProxy.dll"
     },
     {
       "path": "System.Net.WebSockets.Client.dll",
-      "sha256": "9ae53fe2d695d041d834fe741c52a60d77031667dde8078281cf56904aa65fb3",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.WebSockets.Client.dll"
+      "sha256": "3929ecbf7fe9730aa09087ce1b0b95f7ad488700ed297a7b1db9bcdffd379eb7",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.WebSockets.Client.dll"
     },
     {
       "path": "System.Net.WebSockets.dll",
-      "sha256": "dc3632ff6a2f4118904eb64edc433c0d79c497b3ad2c01e1287cc86da14de612",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Net.WebSockets.dll"
+      "sha256": "e53874d48acec015893a570bbf02502905985fa66ca75b4f5f864eff219f5f87",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Net.WebSockets.dll"
     },
     {
       "path": "System.Numerics.dll",
-      "sha256": "c39d8710b4aba77631159b90e04abd81b58ff3cc9fc8433621b76683cd6aec9a",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Numerics.dll"
+      "sha256": "da30ddc2fbfed6382c9a029f4ab19eca96a60ce36bda432f2feb5e209ccd2457",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Numerics.dll"
     },
     {
       "path": "System.Numerics.Vectors.dll",
-      "sha256": "2025fbc96c75d61d82cee26ccacb100d773a4e393630e2697a5c7bc6c4ee5a8e",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Numerics.Vectors.dll"
+      "sha256": "1a2e6f7979950300c1bd28a8ea82d37bbf361d83fb2265b1577513b0d6df9633",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Numerics.Vectors.dll"
     },
     {
       "path": "System.ObjectModel.dll",
-      "sha256": "16f21d6da2db3ce7a1c0b904bc2f3658685156a2155e5aaba8a3d45f4bc06c74",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.ObjectModel.dll"
+      "sha256": "e10ee7ce6c29fb120f6609c74ab7d15732bc9eecca99e2341d955799f6a33216",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.ObjectModel.dll"
     },
     {
       "path": "System.Printing.dll",
-      "sha256": "add5b13aa4c1ba084b16678872c56702dedc4571afed34900715aff170e2ceb3",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Printing.dll"
+      "sha256": "88273c8779147bb044be4ad0f7447b14b4088c3a42349de7f516d119a96c39b1",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Printing.dll"
     },
     {
       "path": "System.Private.CoreLib.dll",
-      "sha256": "69d56e12535d3a8f2f8f89ac8f97577e6dc788d26f2e7b69be8fb5f6ff17ff28",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Private.CoreLib.dll"
+      "sha256": "983f5c8957437aa38fcd239606e60dc2a4a6f551605311591a72e5b285eae957",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Private.CoreLib.dll"
     },
     {
       "path": "System.Private.DataContractSerialization.dll",
-      "sha256": "4e329edac8f17617d2d46d2d472e21c48614276a9879f3f7b4be2cb2841ed3f6",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Private.DataContractSerialization.dll"
+      "sha256": "708714c803ec517c49f88a367e973e4c8a9b818d1a040f67d0a99ca1863e50fb",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Private.DataContractSerialization.dll"
     },
     {
       "path": "System.Private.Uri.dll",
-      "sha256": "eb07de9b8f80dbc1c2cad80598e184a8369f6cbd9d105d50bcc6cd3428e61ce8",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Private.Uri.dll"
+      "sha256": "e13e63bee843aab6b4d21a4913001e9233397fa0c499b9131a63b75feacf3d5e",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Private.Uri.dll"
     },
     {
       "path": "System.Private.Windows.Core.dll",
-      "sha256": "f4c8f8218280630e2d44c185f70da7bca716d058cd6ea9411b55873fbf34bd23",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Private.Windows.Core.dll"
+      "sha256": "dc096f18e2b6af06160d3772cd2d04281f9fd63f3bc2ce5620541601806bec89",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Private.Windows.Core.dll"
     },
     {
       "path": "System.Private.Windows.GdiPlus.dll",
-      "sha256": "4f00cc57380834ac704d86a7d22ae5035b7d171c3bd7a0e3a7dd0dd901054f7c",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Private.Windows.GdiPlus.dll"
+      "sha256": "2c758b2425726d0c10f62e09c14ca7adf1a62fbfb8212129af8ebaf0e32079be",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Private.Windows.GdiPlus.dll"
     },
     {
       "path": "System.Private.Xml.dll",
-      "sha256": "3467185933c682c10a67eb6b4eb78df5a1debc63d4def7708d23db9fb79780fc",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Private.Xml.dll"
+      "sha256": "e821f3686bc217ca44fe3a41c1b1c87ed4074651c8a95640b7b7bc567ab029fc",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Private.Xml.dll"
     },
     {
       "path": "System.Private.Xml.Linq.dll",
-      "sha256": "3c2edaf8c5fafb005e25631b8ed48a64050bd126a8a5cba2f84b6869d6a6df47",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Private.Xml.Linq.dll"
+      "sha256": "18c4e66a11ddc87ad9783439fe8097658acbc363e637b64ce65ec3574e84b057",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Private.Xml.Linq.dll"
     },
     {
       "path": "System.Reflection.DispatchProxy.dll",
-      "sha256": "93b0f758fac7aef8eb3256174fe621ac9de7db98e044e22d4b6cdbf7b462c5a7",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Reflection.DispatchProxy.dll"
+      "sha256": "aa7216f50f0729958763cb49931e74369c689c22618a0ebac4f92c7df5b1ed52",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Reflection.DispatchProxy.dll"
     },
     {
       "path": "System.Reflection.dll",
-      "sha256": "d3d7fa31b89606d7a5c10a26ced05a29d32ab2fb87a54f10c82cd74e8e19725d",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Reflection.dll"
+      "sha256": "9aa8acb636611ba2324bedd4dd9650bc9e7a1f016cf7acc4c2a69051c0cbed4b",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Reflection.dll"
     },
     {
       "path": "System.Reflection.Emit.dll",
-      "sha256": "f0c3777ec9c76eeb3198de980054247fda2d184e8dd3d3693bc433613a6df364",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Reflection.Emit.dll"
+      "sha256": "98ecc074b2e42194daabc81ddafb55a7b3552ea18e8218442301beee0d5556e1",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Reflection.Emit.dll"
     },
     {
       "path": "System.Reflection.Emit.ILGeneration.dll",
-      "sha256": "3f8d14d45f250218d9c66f158b7a218ac73d1f2df75dbcf71a09f12f1711bf5f",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Reflection.Emit.ILGeneration.dll"
+      "sha256": "04b1bf369e833d65c35ea84ecea7f69d125df2c5a224962b95ac43372790bd1a",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Reflection.Emit.ILGeneration.dll"
     },
     {
       "path": "System.Reflection.Emit.Lightweight.dll",
-      "sha256": "f43856d942af20cd256a7358afad7fdb50df4e9e307e29beb34dff8dbd094b6c",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Reflection.Emit.Lightweight.dll"
+      "sha256": "70d3e152e9c235b5d2945ebc8ad1df3c06a815677097a9df9cb192c33e4b1c38",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Reflection.Emit.Lightweight.dll"
     },
     {
       "path": "System.Reflection.Extensions.dll",
-      "sha256": "8ccbd7bd124cbfaa1cfd9315d922dd693ad7ade5d0436d246b188e02b40919df",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Reflection.Extensions.dll"
+      "sha256": "1acbc49deb1a9410cfa6b357c1f2e185e8183584cf4ab237961ddd7a561a0efb",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Reflection.Extensions.dll"
     },
     {
       "path": "System.Reflection.Metadata.dll",
-      "sha256": "5af6e802d91f1e404a95c55e23310185e7de09adac62ffd6fd56b98a6b31b15d",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Reflection.Metadata.dll"
+      "sha256": "4130c090aa1ed9a026ea6473be258b9e07dcb05097836ac569853272679a5c97",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Reflection.Metadata.dll"
     },
     {
       "path": "System.Reflection.Primitives.dll",
-      "sha256": "9cc0088b3e2d6a0771063dafd2c924538dff5087c20610f7826a088a38c27ae0",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Reflection.Primitives.dll"
+      "sha256": "8b2327ca2dffb76764610d6dcde98416df67f18891aea728e1259cfc001e73a9",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Reflection.Primitives.dll"
     },
     {
       "path": "System.Reflection.TypeExtensions.dll",
-      "sha256": "479a0a76d0360120f262ca9d501637916382a5d162f10c29d37b01888f5fd00d",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Reflection.TypeExtensions.dll"
+      "sha256": "380e0b37748c77a120f42ef91453099520bc45af1b0c65b0d3fa6b88f0fa4738",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Reflection.TypeExtensions.dll"
     },
     {
       "path": "System.Resources.Extensions.dll",
-      "sha256": "bbd077e7eaf56b86ef94223dd0a66f0f08922ada45e53d20472c9f2d39668b55",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Resources.Extensions.dll"
+      "sha256": "0313434ea8678f32a42c8f96f84ac32af44ae73b6a5e393724d59df32861b6f0",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Resources.Extensions.dll"
     },
     {
       "path": "System.Resources.Reader.dll",
-      "sha256": "181cf4b3b528f7e2a3316fb792339320a1c40c96c7b45b726ff16257097276e3",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Resources.Reader.dll"
+      "sha256": "c72a47e82365921b09a61f1ca72b722e4d28683d085035937dbfce32ba4503e2",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Resources.Reader.dll"
     },
     {
       "path": "System.Resources.ResourceManager.dll",
-      "sha256": "06fbffe507abc62101f0466d1570cecb074ec6a432a1ba058d4b9360ea13764f",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Resources.ResourceManager.dll"
+      "sha256": "41b34aa003a48c68fba186cd7b5ea4f68e8f6ce4418bd5a68a158a79ad58293c",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Resources.ResourceManager.dll"
     },
     {
       "path": "System.Resources.Writer.dll",
-      "sha256": "1dd70e4933c113a2a9963f79068a1e0fe52bcbb5dfaf54255dd41af5b4e05d35",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Resources.Writer.dll"
+      "sha256": "f4dd1d6fc7f69848f36ff753727331b10d49a5f58d089e18e5d0c10eaf5a0afa",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Resources.Writer.dll"
     },
     {
       "path": "System.Runtime.CompilerServices.Unsafe.dll",
-      "sha256": "bb342e1fbacfe7589b71936fb000c36b54ddc96d578bc0888623e19549c1e6f3",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.CompilerServices.Unsafe.dll"
+      "sha256": "0c2a4e77f62bc47e73ee4868364d7de3013cc41b42f71989f601c0cfb2ef8c8d",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.CompilerServices.Unsafe.dll"
     },
     {
       "path": "System.Runtime.CompilerServices.VisualC.dll",
-      "sha256": "657abf22f77265e6e111fa0c6f55fa176373dd447fcc0f0c4145da91fcdda047",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.CompilerServices.VisualC.dll"
+      "sha256": "3ed2279decba500727a9cb1d810c08148bda497975efdc5db21d636b4b78f9ef",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.CompilerServices.VisualC.dll"
     },
     {
       "path": "System.Runtime.dll",
-      "sha256": "d6b4189c8e9afce3629b27c902c198a54ad3a355ec8409d3880b3b68fb1cf445",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.dll"
+      "sha256": "d610a5690ab8f3ab8329c06517694c51aec0e31cd4d7e375584ddcff7c844751",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.dll"
     },
     {
       "path": "System.Runtime.Extensions.dll",
-      "sha256": "f7e44a3f016421af7130ccdd913c57419d3cd2a0f48e34bdd1295797f2535cf8",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.Extensions.dll"
+      "sha256": "95b093657b594177ef20472048c926bb9ae39feae5783d6c630f56183937c433",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.Extensions.dll"
     },
     {
       "path": "System.Runtime.Handles.dll",
-      "sha256": "b21415740db52c068dddeb4dc61e95a41ec23b1a4c1b1623ff6b65399c7c0fdd",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.Handles.dll"
+      "sha256": "ddedbbb02981acde482bd310b3b48fe9a7003dec68d0cc4b9bcc3663f187a2a8",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.Handles.dll"
     },
     {
       "path": "System.Runtime.InteropServices.dll",
-      "sha256": "bde2bb33524a73e2964cd47ddf753150d685b31ebb1c4779e66ca426b2b419bf",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.InteropServices.dll"
+      "sha256": "5ab8804e4fbd1a5a54afd9e674af544642b73916e25ee672e7b99adc3161adfc",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.InteropServices.dll"
     },
     {
       "path": "System.Runtime.InteropServices.JavaScript.dll",
-      "sha256": "1c91d7b7dd6da38c6426a4be35b3458ef3d127ea84533941528694e9db1a145c",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.InteropServices.JavaScript.dll"
+      "sha256": "ac07e7df59a35bf4ee5ef78502ce187a1880b83612a7bac427f78255c172d35c",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.InteropServices.JavaScript.dll"
     },
     {
       "path": "System.Runtime.InteropServices.RuntimeInformation.dll",
-      "sha256": "f0b683af8a5db0f4cbaa2119f66ba93a01ee0db8ba1079acd01f01d247c111a6",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.InteropServices.RuntimeInformation.dll"
+      "sha256": "499c566f61b78a68d0f48ebb3a6d431c4f3875a1067943d903eab1e7d43fedc0",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.InteropServices.RuntimeInformation.dll"
     },
     {
       "path": "System.Runtime.Intrinsics.dll",
-      "sha256": "61cedf60e24e672bbde2869ceaee84342d22823315aae7fb7b768e9a6e6893a2",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.Intrinsics.dll"
+      "sha256": "422f93053057449c08daa91b49f2eb7503fa4ccc1462ef5556cfe0e1fa5b0003",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.Intrinsics.dll"
     },
     {
       "path": "System.Runtime.Loader.dll",
-      "sha256": "b55e68bf26539914d8eb80718dc5b183f36d53c7fa20103f52c06796d33aa0c6",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.Loader.dll"
+      "sha256": "20660ce31358fe64b0a44aa0bb08022e1081f7d8e1c24a27673e74123000908e",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.Loader.dll"
     },
     {
       "path": "System.Runtime.Numerics.dll",
-      "sha256": "46b0e0c9b0198446a5d4ae8579433a038d7f1199e0378ee6213a0390bdd9a99c",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.Numerics.dll"
+      "sha256": "53b5bf64fd79c665adc58607116d33c4b2be3ae12e22360267e263e695886e57",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.Numerics.dll"
     },
     {
       "path": "System.Runtime.Serialization.dll",
-      "sha256": "39da6e91e025583c2d51a5180614cf278bdf7f6d850c4c011422869efca625ce",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.Serialization.dll"
+      "sha256": "20c4a3e000268704d5a9fa72e10ddec5a462f2ed5ecd18e24d53c0b6929d15ed",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.Serialization.dll"
     },
     {
       "path": "System.Runtime.Serialization.Formatters.dll",
-      "sha256": "18e20e41f0d87206ff1fbede425b7737be7c554c1704af3c684e83bbdec63157",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.Serialization.Formatters.dll"
+      "sha256": "771bc4a61a546cd4a24332fa9161a94d2e55fa08600f8bf9250f6eb08a9afb77",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.Serialization.Formatters.dll"
     },
     {
       "path": "System.Runtime.Serialization.Json.dll",
-      "sha256": "87249d372d73fc7fcdc057be0efba1c36fe7318af832463dcfbf55fd067bfa97",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.Serialization.Json.dll"
+      "sha256": "025a34f5dbff2489bd101924aca35a01bfa1f9d842598e2e041b6edb8ff6845d",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.Serialization.Json.dll"
     },
     {
       "path": "System.Runtime.Serialization.Primitives.dll",
-      "sha256": "5981ef301f6a849ae73bfa0eeb4956992fc15b00f705c35f208eaf6793a37ab3",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.Serialization.Primitives.dll"
+      "sha256": "acf3de0f2562fc05d70627944453443b1a9396a1d0a6ed598beeac35ca266057",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.Serialization.Primitives.dll"
     },
     {
       "path": "System.Runtime.Serialization.Xml.dll",
-      "sha256": "ab0c54734d37e5aac3f726fe7806ff8de5c5bce757f7993135540154a72ade79",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Runtime.Serialization.Xml.dll"
+      "sha256": "347900ebbba53a24797599363bf10070580fc970a9a6ce8d84dc95f416febfea",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Runtime.Serialization.Xml.dll"
     },
     {
       "path": "System.Security.AccessControl.dll",
-      "sha256": "c83dce7b6b0737d14771c9ad38a8726787a91472be503d8f911bfe91668efadb",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.AccessControl.dll"
+      "sha256": "2081ed669eec7431786a8529506f60d2c2ed3b83523eea0d4fd627dac29e2f4a",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.AccessControl.dll"
     },
     {
       "path": "System.Security.Claims.dll",
-      "sha256": "77c7616c8f073677f8a057ef032b21d8f6dfeb19179b936bd54bab268e71cbf5",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Claims.dll"
+      "sha256": "bc239918decbbd1e90f16c30f0182507342a5b0a82dc2d095e9b365ae0a391ab",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Claims.dll"
     },
     {
       "path": "System.Security.Cryptography.Algorithms.dll",
-      "sha256": "0e5de3978293221c0e36bf52786abea8f7b74ebf06de58c9717db4507e59ac10",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Cryptography.Algorithms.dll"
+      "sha256": "bfebcc7308e202b1971d621883574a203ecab74ae992a152dd4071ed08fa00d7",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Cryptography.Algorithms.dll"
     },
     {
       "path": "System.Security.Cryptography.Cng.dll",
-      "sha256": "9198b7e57489278215a2489d66d9d52c7a9d65ae7abe399cc9d27d1b23debbf6",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Cryptography.Cng.dll"
+      "sha256": "a238bc58dabf109aa46685cd4aa3d18a8cc35f4b1e3788710465f2afe5813c9c",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Cryptography.Cng.dll"
     },
     {
       "path": "System.Security.Cryptography.Csp.dll",
-      "sha256": "2774b21002a29479de3523f8781d1411e4990575b50f1316d6a9cd490980c2db",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Cryptography.Csp.dll"
+      "sha256": "3737f8ea4d0a41d83e3e2d860e74b3ca2aab7349f9a265577b0f66faaa6ef109",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Cryptography.Csp.dll"
     },
     {
       "path": "System.Security.Cryptography.dll",
-      "sha256": "b043b1ed136164fd69606a9e7f26f1fc05d0c7cb888c0c00e3b58544623cc7e5",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Cryptography.dll"
+      "sha256": "bea35c3eaf37895b32ff2b90d4b077d61732a7bcc7c9178aa441719d72503be0",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Cryptography.dll"
     },
     {
       "path": "System.Security.Cryptography.Encoding.dll",
-      "sha256": "070abb893bb963b2a846ad8b8c1354563c7b362d1c492eec53538fc28a871001",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Cryptography.Encoding.dll"
+      "sha256": "75b36584506dbd64b68e0d60a2189f70f03262d620cdf26b394b0abc97fe52fd",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Cryptography.Encoding.dll"
     },
     {
       "path": "System.Security.Cryptography.OpenSsl.dll",
-      "sha256": "e2a8cba098ec00d19d043750e8a19374cc65d1a498b9eb15dbffe0eecc579b32",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Cryptography.OpenSsl.dll"
+      "sha256": "dc856022ebdec7f030817c7a6a5fcda06aefaa7e2c7b4cd83d8525db476d9823",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Cryptography.OpenSsl.dll"
     },
     {
       "path": "System.Security.Cryptography.Pkcs.dll",
-      "sha256": "02fad0ef8d9581b078d1cf7b1be0ea49372d741de7846f1d942683f13bd2e490",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Cryptography.Pkcs.dll"
+      "sha256": "5f636c5b1ac88857c417edd4eea592c87d24f1c57b2f8bf1a588d36b1005fab6",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Cryptography.Pkcs.dll"
     },
     {
       "path": "System.Security.Cryptography.Primitives.dll",
-      "sha256": "89e9947ee1e7839eeac2c9c0b37a2b0c0433ff338dadec6380fac1eae375ffd3",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Cryptography.Primitives.dll"
+      "sha256": "2d4f209f4b2f7bc0af1e7fb39c99349f6ad081689e89028a8dce1d580e1f39d9",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Cryptography.Primitives.dll"
     },
     {
       "path": "System.Security.Cryptography.ProtectedData.dll",
-      "sha256": "47b44deea2768d8b527c4ba2fbd9a4d6396a55f7810c2acc69f67d03f85c8d6d",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Cryptography.ProtectedData.dll"
+      "sha256": "4538db41590e506e3bedc9d3f0a55230dd8abd0ecfbc0dbcc49dc904bb14e6c5",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Cryptography.ProtectedData.dll"
     },
     {
       "path": "System.Security.Cryptography.X509Certificates.dll",
-      "sha256": "398e55927b3cfd070bc8d204740e50d012cb78f7a2dcb968a33869b4aa54e067",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Cryptography.X509Certificates.dll"
+      "sha256": "6fe5848bafd502672fd206e4208b64e1aca84627427e131e33167b0795309207",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Cryptography.X509Certificates.dll"
     },
     {
       "path": "System.Security.Cryptography.Xml.dll",
-      "sha256": "d6f2142e5bbf1621d7f9c3abc12bfee7a674a20cb2e8e337554ad836f0e4d264",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Cryptography.Xml.dll"
+      "sha256": "a6881fb32d9318edef94694958dc06c15bcf162ac6bcf5d1792325f73e7bf23a",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Cryptography.Xml.dll"
     },
     {
       "path": "System.Security.dll",
-      "sha256": "e81926edd150a900fa0d6832aa813b2c3dfb156e7116a7cca2d96640ff24e438",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.dll"
+      "sha256": "4887e93d7fbf6c6f0909579400ef892d42896a2123cc1a0c702f7c555e9e9d98",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.dll"
     },
     {
       "path": "System.Security.Permissions.dll",
-      "sha256": "3a10e3da38a9c635d9e7aa4fd286d9da92b8f2f2dac3bebb6a9f193a043615bb",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Permissions.dll"
+      "sha256": "e56984c7c415f3d06503a8bc30b434269facd7d172af6a0287cc677ec1b55583",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Permissions.dll"
     },
     {
       "path": "System.Security.Principal.dll",
-      "sha256": "d1cdbae10415e4f384ecdf34cd6e427f7c1d67bb6549b7e15193006428734bb4",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Principal.dll"
+      "sha256": "089428925c94b2cd5a5faede9bf7799ffa144e899a1e56f1c2c05159660da580",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Principal.dll"
     },
     {
       "path": "System.Security.Principal.Windows.dll",
-      "sha256": "25f1d31f27d8e9a97fa203160dbf9a8a7be8188328ac74516002d0ac071961d9",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.Principal.Windows.dll"
+      "sha256": "6d8813fb7478e09d1411e48143d05306a11c88e2d7b48ced68b527c3e3bc97db",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.Principal.Windows.dll"
     },
     {
       "path": "System.Security.SecureString.dll",
-      "sha256": "3347281129d6cfc4a5c912dbb9f803878c99cc60d125ca5f2adbc4718ccf348a",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Security.SecureString.dll"
+      "sha256": "f51d458bde0a367ebec626cc1c2247a374f5145170fd5df9fd501426f2cc2c4b",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Security.SecureString.dll"
     },
     {
       "path": "System.ServiceModel.Web.dll",
-      "sha256": "9537a9d13c43511fb95b6d30dda7817851b23e864503fa336626522499b51d24",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.ServiceModel.Web.dll"
+      "sha256": "9af5e984adf9989a462618c55de79429563ee20f583e40ad9d001f5022d0b4bd",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.ServiceModel.Web.dll"
     },
     {
       "path": "System.ServiceProcess.dll",
-      "sha256": "13fb65e12deec9ac60a8342dec6caeff8d35b56dc142cdabfab2745620d46fd0",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.ServiceProcess.dll"
+      "sha256": "e40fc253a50bee22e6e20e1af1140bdeb5e92f4459f0427bc8a05a0e81e74821",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.ServiceProcess.dll"
     },
     {
       "path": "System.Text.Encoding.CodePages.dll",
-      "sha256": "e3f7a38a01cd863716d83ae322a007a2d052044cd8bfc2b5b1c268ac05c9d931",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Text.Encoding.CodePages.dll"
+      "sha256": "372a3490aa5e4f6a56625a34615597590475e75588dbf27a20202ce5c12ae998",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Text.Encoding.CodePages.dll"
     },
     {
       "path": "System.Text.Encoding.dll",
-      "sha256": "f1531dcab1fe59529829a1a241953a5e55ef8340c8cf1a21c053eeb7c48e2a84",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Text.Encoding.dll"
+      "sha256": "677fef60be9acb153be1ccaac221ecc93c358231d21cbfd69c98ae98fa71929b",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Text.Encoding.dll"
     },
     {
       "path": "System.Text.Encoding.Extensions.dll",
-      "sha256": "fbbc0dde38272605b8b95271cca7202ca04d5fa115acbcee936e1bed611fd23c",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Text.Encoding.Extensions.dll"
+      "sha256": "3fc0097ce6e2d9f30f180ec390213593b778c04668bb882f860157ba7f6e956d",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Text.Encoding.Extensions.dll"
     },
     {
       "path": "System.Text.Encodings.Web.dll",
-      "sha256": "319eb068c30ae985653a31911086141f5ba26b99e0ce7ff083f455ad42d4c584",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Text.Encodings.Web.dll"
+      "sha256": "34236c5ddbadbd3f96d0aaeb20e4525e88534fc28f1ca0b016d83848529f1167",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Text.Encodings.Web.dll"
     },
     {
       "path": "System.Text.Json.dll",
-      "sha256": "ff440fd7d4ae3d5a6d080c1ebaaae7d5f4145ea162ab12bf8931e92b4311f469",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Text.Json.dll"
+      "sha256": "24556d153c5c00af2f5722a36aaf76939849676bca64fce21ad9b30ecc1a7f64",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Text.Json.dll"
     },
     {
       "path": "System.Text.RegularExpressions.dll",
-      "sha256": "244be34f8333ff60b1fa87f54feea7e8338e2ff96fdb148a4d4bf12b7c981c86",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Text.RegularExpressions.dll"
+      "sha256": "19cc43f776292f988fe33abb15fe5cdd1f0540e97a2ec631161c9207e30da6ef",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Text.RegularExpressions.dll"
     },
     {
       "path": "System.Threading.AccessControl.dll",
-      "sha256": "6f4b852763d9bdf83013893f294cd021a0efd84243374e52e148d8b665ebc8ec",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Threading.AccessControl.dll"
+      "sha256": "cf3cd1099d2bf0d14d2663413efa99ef35ed934d3515be1c7264df58ff79c1e2",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Threading.AccessControl.dll"
     },
     {
       "path": "System.Threading.Channels.dll",
-      "sha256": "26f3f523ae3a685b462c1b192ac752cfa8da5db5ba4e2714b2e64635e717a4d6",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Threading.Channels.dll"
+      "sha256": "91748936a96442fad345cceda65225708729950e3e19ab1259522f24f70bdc5a",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Threading.Channels.dll"
     },
     {
       "path": "System.Threading.dll",
-      "sha256": "6c2137fb877e647a6c0f8909db8ca7af1e6fe95f19c6e531f6a74539fabcc6ad",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Threading.dll"
+      "sha256": "ebaa9bd6123c18b401b0a6606d5be5275a4bb3fe73ff623698c07df256dd5e3e",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Threading.dll"
     },
     {
       "path": "System.Threading.Overlapped.dll",
-      "sha256": "9442e2b745620403121ff4868fd430a2178029c22ae6a8dcac77d957ada4be42",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Threading.Overlapped.dll"
+      "sha256": "3042c32bb00bc3f4c182b29b39043b8bfe519dbc15ae31f1b7a57b8231958a58",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Threading.Overlapped.dll"
     },
     {
       "path": "System.Threading.Tasks.Dataflow.dll",
-      "sha256": "bbf7de8812c20b8e61f9833d72814dd858c4781fa35500b2374c7e5f19d3a246",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Threading.Tasks.Dataflow.dll"
+      "sha256": "e17e81e9395f0620f8f19653a4e10cabdc968bfc2b4f8f0bfbfa729a1042537a",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Threading.Tasks.Dataflow.dll"
     },
     {
       "path": "System.Threading.Tasks.dll",
-      "sha256": "a908649b99249e9533d674ed8838f2cace1f6a4071d848bf9edf7b96dc4ebc5f",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Threading.Tasks.dll"
+      "sha256": "f0bb5a82e4f78a07499688319ba0bf5078758dddd5c6007028d65a18baeff45e",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Threading.Tasks.dll"
     },
     {
       "path": "System.Threading.Tasks.Extensions.dll",
-      "sha256": "b35a1faeecc0fb706b06f470a13fb3b1d2addfef1cd5a81fb1bdbd75ad6c8fdd",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Threading.Tasks.Extensions.dll"
+      "sha256": "c5273c4e16be5914a4975a7fe8c63d5db054931fe9bbb8fcef249e83ed246eb0",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Threading.Tasks.Extensions.dll"
     },
     {
       "path": "System.Threading.Tasks.Parallel.dll",
-      "sha256": "2853f090ef0c1bd47f91800ef71b0b44084b1f703b3b699919466e065ba2fee2",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Threading.Tasks.Parallel.dll"
+      "sha256": "52aaf2bb3024068f062e92db12b6913b5c9ad3b92122b1ac0370fe0f40f06753",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Threading.Tasks.Parallel.dll"
     },
     {
       "path": "System.Threading.Thread.dll",
-      "sha256": "5e1c4834abd41d88f79872557c69d20502e2d220bde333870e31d1a1eb4eacd2",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Threading.Thread.dll"
+      "sha256": "cd8833667e8f837040194ee9cca2e3e047c50a897e1514f59049c9d95e354a42",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Threading.Thread.dll"
     },
     {
       "path": "System.Threading.ThreadPool.dll",
-      "sha256": "2135197f9cbc09004ca02055bf54b5e3d0e2d7a9d61c477e4ef129321eb0b4c2",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Threading.ThreadPool.dll"
+      "sha256": "5d6b7a66161bca76c646c3ef954386bddef60070317d7381bd1f3cae3b6ed4cb",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Threading.ThreadPool.dll"
     },
     {
       "path": "System.Threading.Timer.dll",
-      "sha256": "a7763eba808803faab8e904fd5b467d9c7dd5c18ddd9a584d7c686f08d27e10e",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Threading.Timer.dll"
+      "sha256": "af0370e66f201115b9cc2bc774ee6e54858647381ed55bb72e44095478d03a44",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Threading.Timer.dll"
     },
     {
       "path": "System.Transactions.dll",
-      "sha256": "bfffd1196acf43fc9c88ebb561bb3a964ede3d8269bba09cf3258ead1ab4fcc4",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Transactions.dll"
+      "sha256": "32c9035d0d0425ac81823e0dcf390da9873af970d0c2856f584ac2470d806550",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Transactions.dll"
     },
     {
       "path": "System.Transactions.Local.dll",
-      "sha256": "213df40904a1b088fce848eb34bbc91785cee298632e06670518d306536af23b",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Transactions.Local.dll"
+      "sha256": "2d43ff58649a8b680a95731321a172473381a54fb18bd78063702ecd1804df6f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Transactions.Local.dll"
     },
     {
       "path": "System.ValueTuple.dll",
-      "sha256": "03a5049c71a54d9e8c2f2b9180529804d3e956ad6432a0668946115b29d3a830",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.ValueTuple.dll"
+      "sha256": "e6ec3e8c2013a3387978258aa60e947b46ef1d0bdb97d26f860609e696e1365e",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.ValueTuple.dll"
     },
     {
       "path": "System.Web.dll",
-      "sha256": "5fc03752ad1c79c05bdf71cfc841f7c16cfcc4366365d8f7f31e22cff3cadd7f",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Web.dll"
+      "sha256": "86c80fb864eecf77cd27c40bba62c5385e44bb689c4fc3c123769ecf4d77efc2",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Web.dll"
     },
     {
       "path": "System.Web.HttpUtility.dll",
-      "sha256": "1097a135ce82145a8f7dbacc0b8a4d8951e067652814ff6d9fff0927b21706ce",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Web.HttpUtility.dll"
+      "sha256": "a8228332990bae9ea580dc61cab15ac7a9d3ba02fc0ca66d88658fc9a60a1299",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Web.HttpUtility.dll"
     },
     {
       "path": "System.Windows.Controls.Ribbon.dll",
-      "sha256": "08e476e63d236bb06b1130c97bc10b153ed65726d3c6698cd9b7a671ed769a5a",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Windows.Controls.Ribbon.dll"
+      "sha256": "02bdb12db731e0b882ad4004e06f18b418f8072e4bfe14c8ec0f4cf1a10f45b5",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Windows.Controls.Ribbon.dll"
     },
     {
       "path": "System.Windows.dll",
-      "sha256": "b2a12218c022eba72d8acbc36c012211f965bb49c2fe92c0aaf0964ee785c800",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Windows.dll"
+      "sha256": "32dcb5c5f2dbd85b744ff708f39e3a703f5a75e96bb715569452601de11f1b4f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Windows.dll"
     },
     {
       "path": "System.Windows.Extensions.dll",
-      "sha256": "1466d104dff2dfb0a71c1e081a202d0ea0d448f5efc1a366585dfe94ac6561fb",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Windows.Extensions.dll"
+      "sha256": "d1fd61d926de0ceee305bce6ad639829cbafacf9e91c4999b999cfd88955cad6",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Windows.Extensions.dll"
     },
     {
       "path": "System.Windows.Forms.Design.dll",
-      "sha256": "46c28e8236e1837d7485df07bd51fa0df9e2e33dc2fc96bd7d4fe117958fc9cb",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Windows.Forms.Design.dll"
+      "sha256": "f15d79f9c205a8189a38c753caa5a2c556bf601099d889d96df4b6c9bc86d1ae",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Windows.Forms.Design.dll"
     },
     {
       "path": "System.Windows.Forms.Design.Editors.dll",
-      "sha256": "64fc4ed956694af5305bf72703c13b092ee647611eb0b4a9edf2f83e6bb27997",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Windows.Forms.Design.Editors.dll"
+      "sha256": "c6ce67b9a2e53c1abdd6791209e83be2ed72e34d52643ec55f96b23f6abb756f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Windows.Forms.Design.Editors.dll"
     },
     {
       "path": "System.Windows.Forms.dll",
-      "sha256": "ea1f6fd012bd9e10e8774733774691a03683eae2c76169aff406f0aff9a7ea83",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Windows.Forms.dll"
+      "sha256": "e64a7d4cc4988dc78f8231c8b2a2a501d3464f70e461fc72253207b194b3901d",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Windows.Forms.dll"
     },
     {
       "path": "System.Windows.Forms.Primitives.dll",
-      "sha256": "93e54d724afd731164c8de2a78e0eeea57b9f616cd9ef75547f576b4170188c0",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Windows.Forms.Primitives.dll"
+      "sha256": "dac7659c0440b15657f3500f17b7c54d97e7e40e43dd8563904090d43a93e947",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Windows.Forms.Primitives.dll"
     },
     {
       "path": "System.Windows.Input.Manipulations.dll",
-      "sha256": "7a4729ab0a28e64f208adf68a1e1a2368b86f84e64d3cc2cf11619d2e01df0dc",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Windows.Input.Manipulations.dll"
+      "sha256": "06ab63add1f3c0e1e355a44e568d615b5bb5db5f7965fa880fe686d3fd79fcdd",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Windows.Input.Manipulations.dll"
     },
     {
       "path": "System.Windows.Presentation.dll",
-      "sha256": "3381e52c1790bbf3b518484253118e515cce31ccbb7e9c5161ffed3f2cfa605d",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Windows.Presentation.dll"
+      "sha256": "500549d35b85d7d1860d1a55475dc63e2187563806a34a4d627a0072fc8c0717",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Windows.Presentation.dll"
     },
     {
       "path": "System.Windows.Primitives.dll",
-      "sha256": "9848918a37606cd495ecb97f78a7fd187149db28a2072c9748b7e6cf0d9273ef",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Windows.Primitives.dll"
+      "sha256": "cb33b5f0d10eb3e1f03cc74b6f68c40c828c7c9a0240a216dfa3599bacc6736a",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Windows.Primitives.dll"
     },
     {
       "path": "System.Xaml.dll",
-      "sha256": "614fd9ebb6c12a2d7f52abcdc2e63ec5fc277793d417c5a8d5a8bd017376befd",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Xaml.dll"
+      "sha256": "75b4d598e3ddcff1c78994f694fbf9a6aa6c505f762d11be828bd19011ed2918",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Xaml.dll"
     },
     {
       "path": "System.Xml.dll",
-      "sha256": "8b35480d266706f1c8db8e70216a72ba26d3fb25725f8a1131731e4d380410ef",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Xml.dll"
+      "sha256": "28f10f4ffad07b173af6114e74c5f57e8e02accb59850ef22abc4c6351ef349e",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Xml.dll"
     },
     {
       "path": "System.Xml.Linq.dll",
-      "sha256": "f66daa73628bd932749377aa5094ebad056a63748223ed0dedb4b7dcd49e22b9",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Xml.Linq.dll"
+      "sha256": "dac823176f31b117dbac2ad9576f59607425eca50c73d02331ac3bc4852bb32e",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Xml.Linq.dll"
     },
     {
       "path": "System.Xml.ReaderWriter.dll",
-      "sha256": "496dc55783342234033fe7162f618938691f25dd818633cdd386dba6e4e1c271",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Xml.ReaderWriter.dll"
+      "sha256": "2c0d73ceb380f0bf0e2620dd3c270d926c903dc563a5e8879333eaae5f57bd49",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Xml.ReaderWriter.dll"
     },
     {
       "path": "System.Xml.Serialization.dll",
-      "sha256": "4a38c5a78410d11d32df42565312306eefc1bee5c73a6c5c8c661b0cf1ac0717",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Xml.Serialization.dll"
+      "sha256": "3db5344fc841410d44647dd5a1fef3b1d543501d59ded9ebbc96be2372913191",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Xml.Serialization.dll"
     },
     {
       "path": "System.Xml.XDocument.dll",
-      "sha256": "fd3c02115f7ad89770a70f18f83c8e4cdf8c78bb4f88046923f3285fa853c7f4",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Xml.XDocument.dll"
+      "sha256": "30651001959f0b6dfccd4432cbcfd0d07da0c5948d8914a109f108a9517d3b8b",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Xml.XDocument.dll"
     },
     {
       "path": "System.Xml.XmlDocument.dll",
-      "sha256": "fc671e921ca4cae98c3b1cd0ad0fdf1e75f115917c9fa0826f194efbd149c1ba",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Xml.XmlDocument.dll"
+      "sha256": "dd70d2a5487da1fd127582dce7f9981dcba248d50683052055643dc9e321126b",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Xml.XmlDocument.dll"
     },
     {
       "path": "System.Xml.XmlSerializer.dll",
-      "sha256": "8e9bd064b432d8617038f2100b8268b8f46e4c22a6c09395ad0519e657c8801b",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Xml.XmlSerializer.dll"
+      "sha256": "d7a56b018cd7419e83b60aecbc5ab01a1bbcc2b17f6c29e31e1cec8d3b1c08f8",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Xml.XmlSerializer.dll"
     },
     {
       "path": "System.Xml.XPath.dll",
-      "sha256": "03c3c78e671c3abf1d10c830eb67b8761bec7b6dcc0ae74462736df3616434dd",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Xml.XPath.dll"
+      "sha256": "eadca97de5fb0750e725c7e1f02ba20636fce6e0f8417e67d72f0a66e709a86f",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Xml.XPath.dll"
     },
     {
       "path": "System.Xml.XPath.XDocument.dll",
-      "sha256": "d68c378b07f099610b2eda021a232499cac2d6b96fce72b20a4f0b07efc85513",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/System.Xml.XPath.XDocument.dll"
+      "sha256": "2dffedf3b83ab6c74f09eb71e0af6abc577d9df70545a09297546d2ad9c75eff",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/System.Xml.XPath.XDocument.dll"
     },
     {
       "path": "UIAutomationClient.dll",
-      "sha256": "993e67f301f55f3dede8fd589b7543c2e520c98ca5a734c89ac2eec7f3ee34e9",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/UIAutomationClient.dll"
+      "sha256": "8ce3ffcf3d0761326e58481281868d59540d4057188f59e12fa27d662d1bbc44",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/UIAutomationClient.dll"
     },
     {
       "path": "UIAutomationClientSideProviders.dll",
-      "sha256": "04d5da9ead564f9f2c5b9dffe1e791157773e9b365a80e9ca8a4eb07923e7907",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/UIAutomationClientSideProviders.dll"
+      "sha256": "55534151555a2dd8052b7d4d3d97bcb6f5cb726ccbb7dcd833a8b0550f900418",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/UIAutomationClientSideProviders.dll"
     },
     {
       "path": "UIAutomationProvider.dll",
-      "sha256": "9b3f88894f62f09a8fbab4bbb34fd00480cf3faf8a5dc2e742c039cfdf6949ef",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/UIAutomationProvider.dll"
+      "sha256": "024a82a1f44cddc9762607d61a55ad73beaf09811f2686493cefe02378260907",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/UIAutomationProvider.dll"
     },
     {
       "path": "UIAutomationTypes.dll",
-      "sha256": "058d422dc28f4ef9da309febf4d896f53febc01e72a78f50f2c2d58254a94811",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/UIAutomationTypes.dll"
+      "sha256": "c336708aeef1a9254cf685d76600891142c252b7cc2019e00cc764fe2b37ba44",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/UIAutomationTypes.dll"
     },
     {
       "path": "vcruntime140_cor3.dll",
@@ -1348,18 +1348,18 @@
     },
     {
       "path": "WindowsBase.dll",
-      "sha256": "e960804a80a3623ef7f4de714c008dcc3333a154e38fcae44cad2a65204b7277",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/WindowsBase.dll"
+      "sha256": "d0d5387034e8d0625a2fa9830dcd52cf1f591d9aff5f8689fe2cc00db7a49ec8",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/WindowsBase.dll"
     },
     {
       "path": "WindowsFormsIntegration.dll",
-      "sha256": "90367c9c5639f9e09b9f3e744a5443a183bca4a10d0b12a5100c515acf7e785d",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/WindowsFormsIntegration.dll"
+      "sha256": "d2d133c35fe183f6924d8502d73ab3ee4d341a99d0b44dbfbb6af71af7b132d1",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/WindowsFormsIntegration.dll"
     },
     {
       "path": "wpfgfx_cor3.dll",
-      "sha256": "48a8e8100fd38183a0fabfe7fad0bf9e9d28d65a0827298ef0910b31e6e94cbd",
-      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.2/wpfgfx_cor3.dll"
+      "sha256": "4032bb15f41399123c77a7f02bb19037f213cb32a66159cf1b536bf5f9f1ff92",
+      "url": "https://github.com/antoniukmewgen-byte/Replixer-releases/releases/download/v1.8.6/wpfgfx_cor3.dll"
     },
     {
       "path": "WTelegramClient.dll",
